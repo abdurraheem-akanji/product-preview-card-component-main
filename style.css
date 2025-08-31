@@ -1,0 +1,113 @@
+   
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    background-color:hsl(30, 38%, 92%) ;
+}
+ 
+.main{
+    background-color:hsl(0, 0%, 100%);
+    padding: 30px;
+    width: 60%;
+    border-radius: 0px 10px 10px 0px;
+    
+    
+}
+
+.major{
+    display: flex;
+    margin: 80px  auto;
+    width: 31%;
+    height: 450px;
+    border-radius: 60px;
+    font-size:20px ;
+}
+
+.PEF{
+ color:hsl(228, 12%, 48%) ;
+ font-family: 'Montserrat';
+ font-size: 14px;
+ letter-spacing: 1.5px;
+  
+}
+
+.img{
+    height: 450px;
+    border-radius: 10px 0px 0px 10px;
+    
+}
+
+.floral{
+    /* line-height: ; */
+    padding: 20px 0;
+    font-size: 14px;
+    font-family: 'Montserrat';
+    font-weight: 500;
+    color:hsl(228, 12%, 48%);
+}
+
+.essence{
+    font-size: 30px;
+    margin: 20px 0;
+    font-family: 'Fraunces';
+    font-weight: 700;
+    line-height: 0.9;
+    width: 200px;
+    color:hsl(212, 21%, 14%) ;
+    
+}
+
+
+    .num{
+        display:flex;
+        margin-top:10px;
+    }
+
+    .minor{
+        font-family: 'Fraunces';
+        font-weight: 700;
+        font-size: 30px;
+        color:hsl(158, 36%, 37%)
+    }
+
+    .min{
+         padding:5px;
+         font-size: 15px;
+         font-family: 'Fraunces';
+         color:hsl(228, 12%, 48%);
+         margin-left: 10px;
+         
+    }
+
+    .cart{
+        background-color:hsl(158, 36%, 37%) ;
+        display: flex;
+        padding: 15px 28px;
+        margin-top: 20px;
+        color:hsl(0, 0%, 100%);
+        font-size: 16px;
+        font-weight: 500;
+        border-radius: 5px;
+        width: 100%;
+        justify-content: center;
+        font-family:'Montserrat'; ;
+    
+    }
+
+    .icon{
+        padding-right:10px;
+    }
+
+    .add{
+        font-size:14px ;
+    }
+     
+
+       .cart:hover{
+        background-color: hsl(158, 42%, 18%);
+        cursor: pointer;
+       }
